@@ -1,0 +1,29 @@
+# 오늘 배운 것
+##### 2025/09/15
+---
+- 코드의 세 가지 **책임** : 정보 / 보호 / 행동
+- 상속의 다형성과 캡슐화
+- Dart에서 클래스 안의 변수 등을 공개하는 법 : 언더바를 사용
+- 추상 클래스와 인터페이스
+- 클래스 수정자 :
+  - abstract(추상) : 직접 생성 금지, 부분 구현 가능
+  - interface : 다른 클래스가 대신 구현
+  - base/sealed : 상속 범위 제어
+  - final : 외부 확장 종료, 구현 경계 조정
+- 믹스인 : 메소드의 조합/재사용
+- 고전 소프트웨어 원칙
+  - **SOLID** 원칙(객체지향 설계 5대 원칙)
+    - **S**RP(Single Responsibility Reinciple) / 단일 책임 원칙 :
+      - 하나의 클래스나 모듈은 단 하나의 변경 이유만 가져야 함
+    - **O**CP(Open/Closed Principle) / 개방-폐쇄 원칙 :
+      - 확장에는 열려있어야 하고, 수정에는 닫혀 있어야 함
+    - **L**SP(Liskov Subsituation Principle) / 리스코프 치환 원칙 :
+      - 하위 타입은 언제나 상위 타입으로 교체할 수 있어야 함
+    - **I**SP(Interface Segregation Principle) / 인터페이스 분리 원칙 :
+      - 거대한 인터페이스보다 얇고 구체적인 인터페이스 여러개를 만들어야 함
+    - **D**IP(Dependency Inversion Principle) / 의존역전 원칙 :
+      - 고수준 모듈은 저수준 모듈에 의존해서는 안 되며, 둘 다 추상화에 의존해야 함
+  - KISS(Keep It Simple, Stupid) : 코드 길이보다 이해하기 쉬운 구조 만들기
+  - DRY(Don't Repeat Yourself) : 동일한 로직을 반복하여 작성하지 않기
+  - YAGNI(You Aren't Gonna Need It) : 지금 필요한 기능만 작성하기
+---
